@@ -1,0 +1,666 @@
+
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lilla Ställplatsen | Drängsered</title>
+<style>
+:root {
+  --green: #344b32;
+  --light-green: #e8ebdf;
+  --cream: #f8f6ef;
+  --text: #34372e;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+}
+
+.stallplats {
+  width: 100%;
+  overflow: hidden;
+}
+
+.stall-hero {
+  min-height: 480px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background:
+    linear-gradient(rgba(20,35,20,.25), rgba(20,35,20,.55)),
+    url("stallplats.jpg") center 48% / cover no-repeat;
+  color: white;
+  padding: 50px 20px;
+}
+
+.stall-hero h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(42px, 7vw, 76px);
+  margin: 0 0 10px;
+  text-shadow: 0 2px 12px #2228;
+}
+
+.stall-hero p {
+  font-size: 19px;
+  margin: 0;
+}
+
+.stall-container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 65px 24px;
+}
+
+.stall-intro {
+  text-align: center;
+  max-width: 780px;
+  margin: 0 auto 45px;
+}
+
+.stall-intro h2,
+.stall-section-title {
+  color: var(--green);
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 4vw, 42px);
+  line-height: 1.2;
+}
+
+.stall-intro p {
+  font-size: 17px;
+}
+
+.stall-features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin: 40px 0 65px;
+}
+
+.stall-feature {
+  background: var(--light-green);
+  padding: 25px 18px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.stall-feature .symbol {
+  font-size: 30px;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.stall-feature h3 {
+  color: var(--green);
+  margin: 5px 0;
+  font-size: 18px;
+}
+
+.stall-feature p {
+  font-size: 14px;
+  margin: 0;
+}
+
+.stall-info {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  align-items: center;
+  margin: 65px 0;
+}
+
+.stall-info img {
+  width: 100%;
+  height: 390px;
+  object-fit: cover;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px #00000012;
+}
+
+.stall-info h2 {
+  color: var(--green);
+  font-family: Georgia, serif;
+  font-size: 32px;
+  line-height: 1.2;
+}
+
+.stall-gallery {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.stall-gallery img {
+  width: 100%;
+  border-radius: 14px;
+  display: block;
+}
+
+.stall-booking {
+  background: var(--green);
+  color: white;
+  padding: 55px 25px;
+  text-align: center;
+  border-radius: 16px;
+  margin: 65px 0;
+}
+
+.stall-booking h2 {
+  font-family: Georgia, serif;
+  font-size: 36px;
+  margin: 0 0 10px;
+}
+
+.stall-booking p {
+  font-size: 17px;
+}
+
+.stall-phone {
+  display: inline-block;
+  color: var(--green);
+  background: white;
+  text-decoration: none;
+  padding: 15px 35px;
+  border-radius: 8px;
+  font-size: 23px;
+  font-weight: bold;
+  margin-top: 12px;
+  transition: .2s;
+}
+
+.stall-phone:hover {
+  background: var(--light-green);
+  transform: translateY(-2px);
+}
+
+.stall-nearby {
+  background: var(--light-green);
+  padding: 40px 25px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.stall-nearby h2 {
+  font-family: Georgia, serif;
+  color: var(--green);
+  font-size: 34px;
+  margin-top: 0;
+}
+
+.stall-nearby-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 15px;
+}
+
+.stall-town {
+  padding: 12px;
+}
+
+.stall-town strong {
+  display: block;
+  color: var(--green);
+  font-size: 18px;
+}
+
+.stall-footer {
+  text-align: center;
+  color: #777;
+  padding: 25px;
+  font-size: 14px;
+}
+.topnav {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  overflow: hidden;
+  background-color: transparent;
+  z-index: 1000;
+}
+
+.topnav a {
+  float: right;
+  display: block;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+.topnav .icon {
+  display: none;
+}
+.topnav a:hover, .dropdown:hover .dropbtn {
+  background-color: #555;
+  color: white;
+}
+@media screen and (max-width: 600px) {
+  .topnav a, .dropdown .dropbtn {
+    display: none;
+  }
+  .topnav a.icon {
+    float: right;
+    display: block;
+  }
+}
+@media screen and (max-width: 600px) {
+  .topnav.responsive {position: relative;}
+  .topnav.responsive .icon {
+    position: absolute;
+    right: 0;
+    top: 0;
+
+  }
+  .topnav.responsive a {
+    float: none;
+    display: block;
+    text-align: left;
+    background-color: #000;
+    z-index: 11;
+  }
+  .topnav.responsive .dropdown {float: none;}
+  .topnav.responsive {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+  .topnav.responsive .dropdown .dropbtn {
+    display: block;
+    width: 100%;
+    text-align: left;
+    
+  }
+}
+.topnav {
+        text-align: right;
+    }
+@media (max-width: 700px) {
+  .stall-hero { min-height: 360px; }
+  .stall-container { padding: 45px 18px; }
+  .stall-features { grid-template-columns: repeat(2, 1fr); }
+  .stall-info { grid-template-columns: 1fr; gap: 20px; }
+  .stall-info img { height: 280px; }
+  .stall-nearby-grid { grid-template-columns: repeat(2, 1fr); }
+  .stall-booking h2 { font-size: 29px; }
+  .stall-phone { font-size: 20px; }
+}
+.about-text {
+  flex: 1;
+}
+.about-text p {
+  margin-bottom: 18px;
+  line-height: 1.6;
+  font-size: 1.1rem;
+}
+.about-text {
+  text-align: left;
+}
+body{
+
+  background-color: antiquewhite;
+}
+.hero {
+  background-color: antiquewhite;
+  max-width: 1100px;
+  margin: auto;
+  padding: 65px 24px;
+}
+/* Större skärmar */
+
+
+
+
+    .hero h2 {
+        text-align: center;
+      padding-bottom: 6px;
+      color: #58703e;
+      margin-bottom: 12px;
+    }
+    .hero h1 {
+        text-align: center;
+    }
+    .hero p {
+        text-align: center;
+    }
+    .row{
+        display: flex;
+        justify-content: space-between;
+    }
+    .navigation {
+        display: flex;
+        justify-content: center;
+    }
+    .item, .price {
+        margin: 5px;
+    }
+    .back {
+      display: inline-block;
+      margin-top: 30px;
+      text-decoration: none;
+      color: #58703e;
+      font-weight: bold;
+    }
+    .hero-content {
+        margin: auto;
+    }
+    @media screen and (max-width: 600px) {
+    .modal {
+        padding: 15px;
+    }
+
+    .modal-content {
+        width: 100%;
+        max-width: 100%;
+        margin: auto;
+        padding: 20px;
+        border-radius: 10px;
+    }
+}
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0,0,0,0.4);
+  z-index: 9999;
+  overflow-y: auto;
+  padding: 40px 20px;
+}
+
+.modal-content {
+  background-color: #fff;
+  color: #000;
+  margin: auto;
+  padding: 20px;
+  width: 90%;
+  max-width: 700px;
+  border-radius: 10px;
+  position: relative;
+}
+
+.modal-content h1 {
+  text-align: left;
+}
+
+.close {
+  color: #aaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+@media screen and (max-width: 600px) {
+  .modal {
+    padding: 15px;
+  }
+
+  .modal-content {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .modal-content iframe {
+    display: block;
+    max-width: 100%;
+  }
+}
+.stall-slider {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 14px;
+    box-shadow: 0 8px 25px #00000012;
+}
+
+.stall-slider img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+.stall-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.45);
+    color: white;
+    border: none;
+    padding: 12px 16px;
+    font-size: 22px;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: background 0.2s;
+}
+
+.stall-arrow:hover {
+    background: rgba(0, 0, 0, 0.75);
+}
+
+.stall-prev {
+    left: 12px;
+}
+
+.stall-next {
+    right: 12px;
+}
+
+
+</style>
+</head>
+
+<body>
+    <div id="myModal" class="modal">
+        <div class="modal-content">
+          <span class="close">&times;</span>
+          <h1>Kontakt</h1>
+      
+          <div style="margin-top:20px;">
+            <p><strong>Telefon:</strong>
+              <a href="tel:+46701234567">070-461 80 75</a>
+            </p>
+      
+            <p><strong>E-post:</strong>
+              <a href="mailto:pernilla.ivarsson@outlook.com">
+                pernilla.ivarsson@outlook.com
+              </a>
+            </p>
+      
+            <p><strong>Öppettider:</strong><br>
+              Fredag: Avhämtning matkasse kl. 15-18<br>
+              Lördag: Se aktuella tider på Instagram och Facebook
+            </p>
+      
+            <p><strong>Adress:</strong><br>
+              Tornåsvägen 5, Torup, Sweden 314 96
+            </p>
+      
+            <p><strong>Följ oss:</strong></p>
+      
+            <a href="https://www.facebook.com/profile.php?id=61575822066448&locale=sv_SE" target="_blank">
+              <img src="facebook.png" alt="Facebook" style="height:28px; margin-right:10px;">
+            </a>
+      
+            <a href="https://www.instagram.com/lilla.gronsaksboden/" target="_blank">
+              <img src="instagram.png" alt="Instagram" style="height:28px;">
+            </a>
+      
+            <p style="margin-top:20px;"><strong>Karta:</strong></p>
+      
+            <iframe
+              width="100%"
+              height="400"
+              style="border:0;"
+              loading="lazy"
+              allowfullscreen
+              src="https://www.google.com/maps?q=Tornåsvägen+5,+314+96+Torup,+Sweden&output=embed">
+            </iframe>
+          </div>
+        </div>
+      </div>
+
+      <div class="topnav" id="myTopnav">
+        <a href="index.html">Hem</a>
+        <a href="sortiment.html">Sortiment</a>
+        <a href="javascript:void(0);" class="openModalBtn">Kontakt</a>
+        <a href="ommig.html">Om mig</a>
+        <a href="lillastallplatsen.html">Lilla Ställplatsen</a>
+        <a href="javascript:void(0);" style="font-size:25px; padding:14px 20px;" class="icon" onclick="myFunction()">&#9776;</a>
+      </div>
+      
+<div class="stallplats">
+
+  <section class="stall-hero">
+    <div>
+      <h1>Lilla Ställplatsen</h1>
+      <p>En naturskön plats i hjärtat av Drängsered</p>
+    </div>
+  </section>
+  <main class="stall-container">
+    <section class="stall-info">
+      <div>
+        <h2>Välkommen med din husbil till Lilla Ställplatsen i Drängsered!</h2>
+        <p>
+            En naturskön plats som har utsikt mot Drängsjön och åkrarna runtomkring. Det ligger nära till både vandringsleder och en fin badplats.
+        </p>
+        <p>
+            Vi erbjuder 6 stycken ställplatser på stenläggning och alla har el.
+            Nybyggd toalett med dusch och en mindre tvättmaskin med torkfunktion.
+        </p>
+        <p>
+            Möjlighet till tömning av grå- och svartvatten samt påfyllning av färskvatten finns.
+        </p>
+      </div>
+      <div class="stall-slider">
+        <img id="stallSlide" src="6.jpg" alt="Lilla Ställplatsen">
+    
+        <button class="stall-arrow stall-prev" onclick="changeSlide(-1)">&#10094;</button>
+        <button class="stall-arrow stall-next" onclick="changeSlide(1)">&#10095;</button>
+    </div>
+    </section>
+
+    <section class="stall-info">
+      <div>
+        <h2>Besök vår gårdsbutik</h2>
+        <p>
+            Det finns även möjlighet att köpa delikatesser och egenodlat i den tillhörande gårdsbutiken Lilla Grönsaksboden och via “swish&grab” luckan. Vi säljer även nybakade frallor vissa helger, kan även beställas.
+        </p>
+        <p>
+            Användning av grillplats och uteplats finns tillgängligt i trädgården precis utanför gårdsbutiken.
+        </p>
+        <p>
+            Ställplatsen är öppen hela året.
+        </p>
+      </div>
+      <img src="5.jpg" alt="Swish och grab och egenodlade produkter">
+    </section>
+
+    <section class="stall-booking">
+      <h2>Välkommen till Lilla Ställplatsen!</h2>
+      <p>Ställplatsen är öppen hela året.</p>
+      <p>Välkomna att kontakta för bokning.</p>
+      <a class="stall-phone" href="tel:0704618075">
+        ☎ 070-461 80 75
+      </a>
+    </section>
+
+    <section class="stall-nearby">
+      <h2>Nära till</h2>
+      <div class="stall-nearby-grid">
+        <div class="stall-town">
+          <strong>Torup</strong>
+          1 mil
+        </div>
+        <div class="stall-town">
+          <strong>Hyltebruk</strong>
+          2 mil
+        </div>
+        <div class="stall-town">
+          <strong>Ullared</strong>
+          3,1 mil
+        </div>
+        <div class="stall-town">
+          <strong>Falkenberg</strong>
+          3 mil
+        </div>
+        <div class="stall-town">
+          <strong>Halmstad</strong>
+          4,9 mil
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="stall-footer">
+    Lilla Ställplatsen · Drängsered
+  </footer>
+
+</div>
+<script>
+    const modal = document.getElementById("myModal");
+    const modalBtns = document.querySelectorAll(".openModalBtn");
+    const closeBtn = document.querySelector(".close");
+    
+    modalBtns.forEach(function(btn) {
+      btn.addEventListener("click", function(event) {
+        event.preventDefault();
+        modal.style.display = "block";
+      });
+    });
+    
+    closeBtn.addEventListener("click", function() {
+      modal.style.display = "none";
+    });
+    
+    window.addEventListener("click", function(event) {
+      if (event.target === modal) {
+        modal.style.display = "none";
+      }
+    });
+    function myFunction() {
+  var x = document.getElementById("myTopnav");
+
+  if (x.className === "topnav") {
+    x.className += " responsive";
+  } else {
+    x.className = "topnav";
+  }
+}
+const stallImages = [
+    "6.jpg",
+    "vask.jpg",
+    "dusch.jpg",
+    "toalett.jpg"
+];
+
+let currentSlide = 0;
+
+function changeSlide(direction) {
+    currentSlide += direction;
+
+    if (currentSlide >= stallImages.length) {
+        currentSlide = 0;
+    }
+
+    if (currentSlide < 0) {
+        currentSlide = stallImages.length - 1;
+    }
+
+    document.getElementById("stallSlide").src = stallImages[currentSlide];
+}
+    </script>
+</body>
+</html>

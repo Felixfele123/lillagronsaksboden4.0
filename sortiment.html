@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-WWC1WWY0PF"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-WWC1WWY0PF');
+</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sortiment – Lilla Grönsaksboden i Hylte</title>
+  <style>
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+.topnav {
+  overflow: hidden;
+  background-color: transparent;
+}
+
+.topnav a {
+  float: right;
+  display: block;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+.active {
+  background-color: #04AA6D;
+  color: white;
+}
+
+.topnav .icon {
+  display: none;
+}
+
+.dropdown {
+  float: left;
+  overflow: hidden;
+}
+
+.dropdown .dropbtn {
+  font-size: 17px;    
+  border: none;
+  outline: none;
+  color: white;
+  padding: 14px 16px;
+  background-color: inherit;
+  font-family: inherit;
+  margin: 0;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+.dropdown-content a {
+  float: none;
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+}
+
+.topnav a:hover, .dropdown:hover .dropbtn {
+  background-color: #555;
+  color: white;
+}
+
+.dropdown-content a:hover {
+  background-color: #ddd;
+  color: black;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+@media screen and (max-width: 600px) {
+  .topnav a, .dropdown .dropbtn {
+    display: none;
+  }
+  .topnav a.icon {
+    float: right;
+    display: block;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .topnav {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 100%;
+    z-index: 1000;
+  }
+
+  .topnav.responsive {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    overflow: visible;
+  }
+
+  .topnav.responsive .icon {
+    position: absolute;
+    right: 0;
+    top: 0;
+  }
+
+  .topnav.responsive a {
+    float: none;
+    display: block;
+    text-align: left;
+    background-color: #000;
+    position: relative;
+    z-index: 1001;
+  }
+
+  .topnav.responsive .dropdown {
+    float: none;
+  }
+
+  .topnav.responsive .dropdown-content {
+    position: relative;
+  }
+
+  .topnav.responsive .dropdown .dropbtn {
+    display: block;
+    width: 100%;
+    text-align: left;
+  }
+}
+.modal {
+  display: none; /* Hidden by default */
+  position: fixed; /* Stay in place */
+  z-index: 2; /* Sit on top */
+  padding-top: 200px; /* Location of the box */
+  left: 0;
+  top: 0;
+  width: 100%; /* Full width */
+  height: 100%; /* Full height */
+  overflow: auto; /* Enable scroll if needed */
+  background-color: rgb(0,0,0); /* Fallback color */
+  background-color: rgba(0,0,0,0.4); /* Black w/ opacity */
+}
+
+/* Modal Content */
+.modal-content {
+  background-color: #fefefe;
+  margin: auto;
+  padding: 20px;
+  border: 1px solid #888;
+  width: 80%;
+}
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background: url('gronsaker.jpg') center/cover no-repeat fixed;
+  margin: 0;
+}
+
+
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    h1 {
+      font-family: 'Georgia', serif;
+      color: #58703e;
+      font-size: 2.8rem;
+      margin-bottom: 10px;
+    }
+
+    .intro {
+      font-style: italic;
+      color: #6b7a4a;
+    }
+
+    section {
+      margin-bottom: 40px;
+    }
+    .hero {
+  background-color: antiquewhite;
+  padding: 50px 20px;
+  width: 100%;
+
+  margin-top: 160px;   /* ← flyttar ner hero */
+}
+/* Större skärmar */
+@media (min-width: 1200px) {
+  .hero {
+    padding: 120px 80px;   /* mer luft uppe/nere och på sidorna */
+  }
+}
+
+
+
+    .hero h2 {
+      border-bottom: 2px solid #a3b97d;
+      padding-bottom: 6px;
+      color: #58703e;
+      margin-bottom: 12px;
+    }
+    .hero h1 {
+        text-align: center;
+    }
+    .hero p {
+        text-align: center;
+    }
+    .row{
+        display: flex;
+        justify-content: space-between;
+    }
+    .navigation {
+        display: flex;
+        justify-content: center;
+    }
+    .item, .price {
+        margin: 5px;
+    }
+    .back {
+      display: inline-block;
+      margin-top: 30px;
+      text-decoration: none;
+      color: #58703e;
+      font-weight: bold;
+    }
+    .hero-content {
+        max-width: 90%;
+        margin: auto;
+    }
+    .social-footer {
+  background-color: #000;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.social-footer img {
+  height: 28px;
+  width: auto;
+  filter: invert(1); /* gör ikoner vita om de är svarta */
+  transition: transform 0.3s, opacity 0.3s;
+}
+
+.social-footer img:hover {
+  transform: scale(1.1);
+  opacity: 0.8;
+}
+    /* Responsive */
+    @media(max-width: 500px) {
+  header h1 {
+    font-size: 2.5rem;      /* mindre text på små skärmar */
+  }
+}
+.page-content {
+  flex: 1;
+  min-height: calc(100svh - 60px); /* 👈 footer-höjden */
+}
+
+
+.social-footer {
+  margin-top: auto;
+}
+.site-copyright {
+  position: fixed;
+  bottom: 15px;
+  left: 15px;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.8);
+  z-index: 100;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.social-footer {
+  height: 60px;
+  margin-top: auto;
+}
+.social-footer {
+  background-color: #000;
+  height: 60px;              /* 👈 EN fast höjd */
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+
+  padding-right: 40px;
+  gap: 25px;
+
+  margin-top: auto;
+}
+
+
+.social-footer a {
+  color: #fff;           /* 👈 vit text */
+  text-decoration: none; /* valfritt – tar bort understrykning */
+  font-size: 0.9rem;
+}
+
+
+.social-footer img {
+  height: 28px;               /* 👈 mindre än innan */
+  width: auto;
+  filter: invert(1);
+  transition: transform 0.3s, opacity 0.3s;
+}
+
+
+
+
+.social-footer img:hover {
+  transform: scale(1.1);
+  opacity: 0.8;
+}
+@media (max-width: 600px) {
+  .social-footer img {
+    height: 24px;
+  }
+}
+* {
+  box-sizing: border-box;
+}
+.row {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;  /* så att innehållet bryts på små skärmar */
+}
+.hero, .hero-content, img {
+  max-width: 100%;
+}
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;                       /* täcker hela skärmen */
+  background-color: rgba(0,0,0,0.4);
+  z-index: 999;
+
+  overflow-y: auto;               /* 👈 gör att hela modalen kan scrollas */
+  padding: 40px 20px;             /* lite luft runt */
+}
+
+
+/* Modal Content */
+.modal-content {
+  background-color: #fff;
+  color: #000;
+  margin: auto;
+  padding: 20px;
+  width: 90%;
+  max-width: 700px;
+
+  border-radius: 10px;
+
+  max-height: none;               /* 👈 viktigt */
+}
+
+/* The Close Button */
+.close {
+  color: #aaaaaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+  color: #000;
+  text-decoration: none;
+  cursor: pointer;
+}
+.modal-content {
+  background-color: #fefefe;
+  color: #000; /* svart text */
+  margin: auto;
+  padding: 20px;
+  border: 1px solid #888;
+  width: 80%;
+  position: relative;
+  z-index: 10;
+}
+@media screen and (max-width: 600px) {
+    .modal {
+        padding: 15px;
+    }
+
+    .modal-content {
+        width: 100%;
+        max-width: 100%;
+        margin: auto;
+        padding: 20px;
+        border-radius: 10px;
+    }
+}
+/* Kontaktfönster – samma utseende som på Lilla Ställplatsen */
+
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0,0,0,0.4);
+  z-index: 9999;
+  overflow-y: auto;
+  padding: 40px 20px;
+}
+
+.modal-content {
+  background-color: #fff;
+  color: #000;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  margin: auto;
+  padding: 20px;
+  width: 90%;
+  max-width: 700px;
+  border: 1px solid #888;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+
+/* Återställer avstånd som indexsidans CSS-reset tar bort */
+.modal-content p {
+  margin: 1em 0;
+}
+
+.modal-content h1 {
+  font-family: Arial, sans-serif;
+  font-size: 2em;
+  font-weight: bold;
+  line-height: 1.7;
+  margin: 0.67em 0;
+  text-align: left;
+  color: #000;
+}
+
+.modal-content iframe {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.modal-content img {
+  vertical-align: middle;
+}
+
+.close {
+  color: #aaaaaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.close:hover {
+  color: #000;
+}
+
+@media screen and (max-width: 600px) {
+  .modal {
+    padding: 15px;
+  }
+
+  .modal-content {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+  </style>
+</head>
+<body>
+  <div id="myModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h1>Kontakt</h1>
+  
+      <div style="margin-top:20px;">
+        <p><strong>Telefon:</strong> <a href="tel:+46701234567">070-461 80 75</a></p>
+        <p><strong>E-post:</strong> <a href="mailto:pernilla.ivarsson@outlook.com">pernilla.ivarsson@outlook.com</a></p>
+      <p><strong>Öppettider:</strong><br>Fredag: Avhämtning matkasse kl. 15-18 <br>Lördag: Se aktuella tider på Instagram och facebook</p>
+        <p><strong>Adress:</strong><br>Tornåsvägen 5, Torup, Sweden 314 96</p>
+  
+        <p><strong>Följ oss:</strong></p>
+        <a href="https://www.facebook.com/profile.php?id=61575822066448&locale=sv_SE" target="_blank">
+          <img src="facebook.png" alt="Facebook" style="height:28px; margin-right:10px;">
+        </a>
+        <a href="https://www.instagram.com/lilla.gronsaksboden/" target="_blank">
+          <img src="instagram.png" alt="Instagram" style="height:28px;">
+        </a>
+  
+        <p style="margin-top:20px;"><strong>Karta:</strong></p>
+        <iframe
+        width="100%"
+        height="400"
+        style="border:0;"
+        loading="lazy"
+        allowfullscreen
+        src="https://www.google.com/maps?q=Tornåsvägen+5,+314+96+Torup,+Sweden&output=embed">
+      </iframe>
+      
+      </div>
+    </div>
+  </div>
+
+  <div class="topnav" id="myTopnav">
+    <a href="index.html">Hem</a>
+    <a href="sortiment.html">Sortiment</a>
+    <a href="javascript:void(0);" class="openModalBtn">Kontakt</a>
+    <a href="ommig.html">Om mig</a>
+    <a href="lillastallplatsen.html">Lilla Ställplatsen</a>
+    <a href="javascript:void(0);" style="font-size:25px; padding:14px 20px;" class="icon" onclick="myFunction()">&#9776;</a>
+  </div>
+  
+  <header>
+
+  </header>
+  <div class="hero">
+    <div class="hero-content">
+  
+      <section>
+        <h1>Vårt Sortiment</h1>
+        <p class="intro">Utbudet varierar efter säsong och tillgång</p>
+      </section>
+  
+      <section>
+        <h2>Grönsaker</h2>
+        <div>
+            <div class="row">
+                <span class="item">Potatis, Carolus (mjölig sort) 2kg</span>
+                <span class="price">54kr</span>
+            </div>          
+            <div class="row">
+                <span class="item">Röd- & gul lök</span>
+                <span class="price">20kr/st</span>
+            </div>  
+        <div>
+      </section>
+  
+      <section>
+        <h2>Övrigt</h2>
+        <div class="row">
+          <span class="item">Tomatmarmelad</span>
+          <span class="price">60kr</span>
+      </div>  
+        <div>
+          <div class="row">
+            <span class="item">Päron/vaniljmarmelad</span>
+            <span class="price">55kr</span>
+        </div>  
+          <div class="row">
+            <span class="item">Päron/rosmarinmarmelad</span>
+            <span class="price">55kr</span>
+        </div>  
+            <div class="row">
+                <span class="item">Fröknäcke, 120g </span>
+                <span class="price">42kr</span>
+            </div>          
+            <div class="row">
+                <span class="item">Squashfrallor</span>
+                <span class="price">16kr/st</span>
+            </div>  
+            <div class="row">
+                <span class="item">Honung från Hambergs Bigårdar</span>
+                <span class="price">fast 100kr, flytande 70kr</span>
+            </div>  
+            <div class="row">
+              <span class="item">Ägg från Tåghults gård, 1 flak</span>
+              <span class="price">140kr</span>
+          </div>  
+          <div class="row">
+            <span class="item">I frysen finns alltid ett utbud av fisk från Björkängs Fisk, kött från Vj Vilt och lamm från Lilla Kärshult. Jag förädlar också grönsaker och fryser in så det kan finnas allt från riven squash, persilja, vaxbönor och tomatsås.</span>
+        </div>  
+        <div>
+      </section>
+  
+      <a href="index.html" class="back">← Tillbaka till startsidan</a>
+  
+    </div>
+  </div>
+  <footer class="social-footer">
+    <a href="https://www.facebook.com/profile.php?id=61575822066448&locale=sv_SE" target="_blank" aria-label="Facebook">
+      <img src="facebook.png" alt="Facebook">
+    </a>
+    <a href="https://www.instagram.com/lilla.gronsaksboden/" target="_blank" aria-label="Instagram">
+      <img src="instagram.png" alt="Instagram">
+    </a>
+
+    <a>© Lilla Grönsaksboden</a>   
+
+  </footer>
+  <script>
+
+    function myFunction() {
+      var x = document.getElementById("myTopnav");
+      if (x.className === "topnav") {
+        x.className += " responsive";
+      } else {
+        x.className = "topnav";
+      }
+    }
+
+// Hämta kontaktfönstret
+var modal = document.getElementById("myModal");
+
+// Hämta alla kontaktknappar
+var buttons = document.querySelectorAll(".openModalBtn");
+
+// Öppna kontaktfönstret
+buttons.forEach(function(btn) {
+  btn.onclick = function() {
+    modal.style.display = "block";
+  };
+});
+
+// Stäng med krysset
+var span = document.getElementsByClassName("close")[0];
+
+span.onclick = function() {
+  modal.style.display = "none";
+};
+
+// Stäng genom att klicka utanför rutan
+window.onclick = function(event) {
+  if (event.target == modal) {
+    modal.style.display = "none";
+  }
+};
+    </script> 
+
+</body>
+</html>
